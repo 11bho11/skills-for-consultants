@@ -18,15 +18,17 @@ Detect the surface before anything else.
 
 Return all output in the chat. Leave the document, deck and every shape exactly as they are, under any phrasing of the request; where the user asks for the block to go back onto the slide, return it in chat and note that it is ready to paste.
 
-Where the input is mostly finished prose or a bare topic, expand it as given and say in one line that a refinement or topic-drafting skill fits it better.
+Where the input is an existing draft block (lead sentences with nested bullets, often from `first-draft`) with the user's feedback on it, the block and the feedback together are the material. The claims the feedback keeps or adds are the claim list, in the block's order, and each point the feedback emphasises becomes a lead claim. Where the block has a sourcing key, carry over every entry that still supports a kept claim.
+
+Otherwise, where the input is mostly finished prose or a bare topic, expand it as given and say in one line that a refinement or topic-drafting skill fits it better.
 
 **Done when:** you have listed, for yourself, every claim in the user's material in their order.
 
 ### 2. Load the context
 
 1. Look for **house rules**: a style guide the user supplied, a house-knowledge skill or file available in this session, or a style section in a project brief.
-2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Use its scope, audience and client terminology.
-3. Note any **connected source folder** or project documents. These rank alongside primary sources for research.
+2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Take scope, audience and client terminology from it, and the slide plan entry (`P` ID) for this slide where one exists: its message, exhibit, sources and the scope items it serves.
+3. Note the brief's **source library** (`L` entries) and any **connected source folder** or project documents. These rank alongside primary sources for research.
 
 Apply everything in the precedence order set in the Analyst register.
 
@@ -34,7 +36,7 @@ Apply everything in the precedence order set in the Analyst register.
 
 ### 3. Research
 
-Search to serve the user's claims, for three purposes only:
+Where a brief exists, search the plan entry's sources and the source library before the web. Search to serve the user's claims, for three purposes only:
 
 1. **Source what they asserted.** Every figure, named-entity claim, regulatory or contractual statement and third-party projection in their material needs a retrieved source before it appears in the block.
 2. **Supply missing attachments.** Where they wrote a figure without a unit, period, scope or baseline, find the missing ones.
@@ -68,7 +70,7 @@ Fix what fails, then return.
 
 The user's material sets the argument. Every rule here serves that.
 
-- **Keep every claim.** Where one of their claims cannot be sourced, keep it in clean prose and list it under `Unverified`. A silently dropped claim is the worst failure this skill can produce.
+- **Keep every claim.** The one exception is a claim the user's feedback cuts from an existing draft block; list each such cut in one line beneath the block. Where one of their claims cannot be sourced, keep it in clean prose and list it under `Unverified`. A silently dropped claim is the worst failure this skill can produce.
 - **Keep their ordering.** Where their sequence is genuinely illogical, follow it and note the alternative in one line beneath the block.
 - **Keep their emphasis.** A point given three fragments is a lead sentence. A point given four words is a bullet.
 - **Add support only.** The permitted additions are evidence, mechanism, definition, disaggregation, exception, the four attachments on a figure, a driver for a projection, a referent for a comparative, the condition on a "could", and a gloss on a named entity. Each serves a claim they made. Where the material is too thin to reach the length floor with support alone, write what it supports and say so in one line.

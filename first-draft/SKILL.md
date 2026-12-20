@@ -25,8 +25,8 @@ Where the input is the user's own notes or finished prose, draft from it as a to
 ### 2. Load the context
 
 1. Look for **house rules**: a style guide the user supplied, a house-knowledge skill or file available in this session, or a style section in a project brief.
-2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Take scope, audience, client terminology and any slide plan entry for this topic from it.
-3. Note any **connected source folder** or project documents. These rank alongside primary sources for research.
+2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Take scope, audience and client terminology from it, and the slide plan entry (`P` ID) for this slide where one exists: its message, exhibit, sources and the scope items it serves.
+3. Note the brief's **source library** (`L` entries) and any **connected source folder** or project documents. These rank alongside primary sources for research.
 
 Apply everything in the precedence order set in the Analyst register.
 
@@ -44,6 +44,7 @@ Where the topic is workable as given, start research immediately and state any s
 
 Search before writing. Every figure, named-entity claim, regulatory or contractual statement and third-party projection in the block comes from material retrieved in this task.
 
+- Where a brief exists, search the plan entry's sources and the source library before the web.
 - Run enough searches to cover each lead claim you intend to make: typically four to eight for one block, more where the topic spans several jurisdictions or sectors.
 - Prefer primary sources: connected project documents, government departments, regulators, legislation, company filings, standards bodies, peer-reviewed work. Use trade press and analyst notes where they carry the only available figure, and attribute them as such.
 - Where sources conflict on a figure, adopt one and record the reconciliation under `Notes`.

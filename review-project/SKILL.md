@@ -26,6 +26,8 @@ For a section review, read every slide into the ledger so cross-slide checks see
    - **known data gaps**: each gap, missing dataset or caveat the brief records;
    - the **slide plan**, where one exists: slide order, the section each slide belongs to, and the storyline;
    - any domain notes and source list, for judging numbers.
+
+   Where the brief already numbers these items (`S1`, `R1`, `G1`, `P1`, as `setup-project` and `setup-slides` write them), keep those IDs in the coverage tables and findings.
 2. Look for **house rules**: a style guide the user supplied, a house-knowledge skill or file available in this session, or a style section in the project brief.
 3. Where no brief exists, ask the user once, in one message, for the scope of work, the client's specific requests and any known data gaps. Use what they give. A check left with no list is recorded as "not applicable: no brief".
 

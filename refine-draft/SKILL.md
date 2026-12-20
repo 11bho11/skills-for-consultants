@@ -20,6 +20,8 @@ Detect the surface before anything else.
 
 Return all output in the chat. Leave the document, deck and every shape exactly as they are, under any phrasing of the request. This guardrail matters most here, since a refinement request reads like an instruction to change text in place. Where the user asks for the refined text to replace the original, return it in chat and note that it is ready to paste.
 
+A draft block (lead sentences with nested bullets, often from `first-draft` or `expand-draft`) is finished text. Refine it in that shape. Where it has a sourcing key, keep its `Sources`, `Unverified` and `Notes` entries re-keyed to any opening words you change, and add entries for content you add from retrieval.
+
 Where finished paragraphs carry a few fragments, complete the fragments in the form of the surrounding prose. Where the input is mostly bullets or fragments, refine it as given and say in one line that a notes-expansion skill fits it better.
 
 **Done when:** you have listed, for yourself, every claim and every gap (see Unfinished content) in the input.
@@ -27,7 +29,7 @@ Where finished paragraphs carry a few fragments, complete the fragments in the f
 ### 2. Load the context
 
 1. Look for **house rules**: a style guide the user supplied, a house-knowledge skill or file available in this session, or a style section in a project brief. House rules are the primary standard for this skill.
-2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Use its client terminology and scope when judging terms and flagging off-scope material.
+2. Look for a **project brief**: hidden brief slides in the open deck, a brief document, or brief text in the conversation. Use its client terminology, scope and the slide plan entry (`P` ID) for this slide, where one exists, when judging terms and flagging off-scope material. Note its **source library** (`L` entries) for research.
 
 Apply everything in the precedence order set in the Analyst register.
 
@@ -41,7 +43,7 @@ Where a sentence admits two readings that produce different claims, stop and ask
 
 ### 4. Research
 
-Search only to serve claims already in the draft:
+Where a brief exists, search the plan entry's sources and the source library before the web. Search only to serve claims already in the draft:
 
 1. **Fill explicit gaps**: a placeholder figure, a "check this", a sentence left open.
 2. **Fill register gaps**: the missing attachment, driver, referent or condition on an existing claim.

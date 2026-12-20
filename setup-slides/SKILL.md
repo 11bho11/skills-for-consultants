@@ -63,7 +63,7 @@ Show the plan in chat: the governing thought, the sections with their messages, 
 
 ### 6. Write the plan
 
-Write the plan to `Project Brief: Slide Plan` slides, placed after the other brief slides, or as a `Slide Plan` section of `project-brief.md`. Order: the governing thought, the sections with their messages, then the slide entries in deck order, one block per entry with each field label on its own line. Hide every plan slide; in slide XML a hidden slide carries `show="0"` on its root `p:sld` element. Use the theme's body font at the size that fits, no smaller than 10 pt. In revise mode, edit the plan slides in place.
+Write the plan to `Project Brief: Slide Plan` slides, placed after the other brief slides (after the last slide of the deck where none exist), or as a `Slide Plan` section of `project-brief.md`. Order: the governing thought, the sections with their messages, then the slide entries in deck order, one block per entry with each field label on its own line. Hide every plan slide; in slide XML a hidden slide carries `show="0"` on its root `p:sld` element. Use the theme's body font at the size that fits, no smaller than 10 pt. In revise mode, edit the plan slides in place.
 
 Then read the plan slides back and confirm that every plan slide is hidden, every entry appears with every field, entry IDs are unique, and all text fits.
 
